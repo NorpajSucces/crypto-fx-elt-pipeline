@@ -1,0 +1,7 @@
+[project]
+name = "crypto-fx-elt-pipeline"
+version = "0.1.0"
+description = "Modern Cloud ELT pipeline on GCP for daily crypto OHLCV and ECB FX analytics"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = []
