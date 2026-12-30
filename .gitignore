@@ -41,3 +41,7 @@ airflow/plugins/__pycache__/
 Thumbs.db
 .vscode/
 .idea/
+
+# Ignore local dbt metadata and AWS configuration.
+dbt/.user.yml
+.aws/git 

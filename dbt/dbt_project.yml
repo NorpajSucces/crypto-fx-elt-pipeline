@@ -1,0 +1,8 @@
+# Connect this dbt project to the local Athena profile.
+name: crypto_fx_elt
+version: "1.0.0"
+config-version: 2
+profile: crypto_fx_elt
+
+# Look for model SQL files in dbt/models/.
+model-paths: ["models"]
