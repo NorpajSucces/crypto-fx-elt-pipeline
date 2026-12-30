@@ -10,6 +10,7 @@ dist/
 build/
 
 # Secrets & local environment (NEVER commit)
+# Keep the public template while ignoring local environment files and credentials.
 .env
 .env.*
 !.env.example
@@ -21,6 +22,7 @@ secrets/
 *.key
 
 # Local raw/intermediate data
+# Writers generate the local partition tree under data/.
 data/
 *.parquet
 
